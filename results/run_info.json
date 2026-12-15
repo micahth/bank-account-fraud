@@ -1,0 +1,69 @@
+{
+  "python": "3.13.18",
+  "pandas": "3.0.5",
+  "numpy": "2.5.3",
+  "scikit-learn": "1.9.1",
+  "lightgbm": "4.7.0",
+  "seed": 123,
+  "rows": 1000000,
+  "features": [
+    "income",
+    "name_email_similarity",
+    "prev_address_months_count",
+    "current_address_months_count",
+    "customer_age",
+    "days_since_request",
+    "intended_balcon_amount",
+    "payment_type",
+    "zip_count_4w",
+    "velocity_6h",
+    "velocity_24h",
+    "velocity_4w",
+    "bank_branch_count_8w",
+    "date_of_birth_distinct_emails_4w",
+    "employment_status",
+    "credit_risk_score",
+    "email_is_free",
+    "housing_status",
+    "phone_home_valid",
+    "phone_mobile_valid",
+    "bank_months_count",
+    "has_other_cards",
+    "proposed_credit_limit",
+    "foreign_request",
+    "source",
+    "session_length_in_minutes",
+    "device_os",
+    "keep_alive_session",
+    "device_distinct_emails_8w"
+  ],
+  "chosen": {
+    "logistic_regression": "0.1",
+    "random_forest": "20",
+    "lightgbm": "(63, 160)"
+  },
+  "frozen_thresholds": {
+    "logistic_regression": {
+      "fpr5": 0.028629785403609276,
+      "cost5": 0.09731271117925644,
+      "cost10": 0.05700810253620148,
+      "cost20": 0.034667979925870895,
+      "cost50": 0.01255146786570549
+    },
+    "random_forest": {
+      "fpr5": 0.036070238141841425,
+      "cost5": 0.08963997215319333,
+      "cost10": 0.06115091094251768,
+      "cost20": 0.036920514629677735,
+      "cost50": 0.02068389295225377
+    },
+    "lightgbm": {
+      "fpr5": 0.02861344164948215,
+      "cost5": 0.11282330417467891,
+      "cost10": 0.06813086224302402,
+      "cost20": 0.030984475309954,
+      "cost50": 0.011832295177527206
+    }
+  },
+  "runtime_minutes": 9.8
+}

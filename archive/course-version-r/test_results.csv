@@ -1,0 +1,4 @@
+"Model","Threshold","ROC_AUC","PR_AUC_at_1_1pct","Accuracy_test_sample","Precision_test_sample","Precision_at_1_1pct","Recall","Specificity","TP","FP","FN","TN","source_prevalence","missed_fraud_cost","false_alarm_cost"
+"Random forest (600 trees)",0.057601,0.803979,0.07827,0.753244,0.84,0.118743,0.228972,0.981049,294,56,990,2899,0.011029,10,1
+"KNN (k = 51)",0.072808,0.792511,0.06079,0.724463,0.845238,0.122939,0.110592,0.991201,142,26,1142,2929,0.011029,10,1
+"Decision tree",0.09793,0.770666,0.07139,0.741213,0.837545,0.116856,0.180685,0.984772,232,45,1052,2910,0.011029,10,1
