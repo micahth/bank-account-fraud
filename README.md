@@ -153,7 +153,7 @@ The script uses seed 123 and writes every table to `results/` and every chart to
 
 If you use this analysis, please cite it as (APA 7th edition):
 
-Holmquist, M. T. (2026). *Bank account application fraud: Benchmarking and cost-sensitive thresholds* [Computer software]. GitHub. https://github.com/micahth/bank-account-fraud
+Holmquist, M. (2026). *Bank account application fraud: Benchmarking and cost-sensitive thresholds* [Computer software]. GitHub. https://github.com/micahth/bank-account-fraud
 
 The data comes from:
 
