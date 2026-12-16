@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it as below."
+type: software
+title: "Bank Account Application Fraud: Benchmarking and Cost-Sensitive Thresholds"
+authors:
+  - family-names: Holmquist
+    given-names: Micah T.
+repository-code: "https://github.com/micahth/bank-account-fraud"
+url: "https://github.com/micahth/bank-account-fraud"
+license: MIT
+date-released: 2026-12-15
+keywords:
+  - fraud detection
+  - machine learning
+  - algorithmic fairness
+  - calibration
+  - LightGBM
+references:
+  - type: conference-paper
+    title: "Turning the Tables: Biased, Imbalanced, Dynamic Tabular Datasets for ML Evaluation"
+    authors:
+      - family-names: Jesus
+        given-names: Sérgio
+      - family-names: Pombal
+        given-names: José
+      - family-names: Alves
+        given-names: Duarte
+      - family-names: Cruz
+        given-names: André
+      - family-names: Saleiro
+        given-names: Pedro
+      - family-names: Ribeiro
+        given-names: Rita P.
+      - family-names: Gama
+        given-names: João
+      - family-names: Bizarro
+        given-names: Pedro
+    collection-title: "Advances in Neural Information Processing Systems 35 (NeurIPS 2022), Datasets and Benchmarks Track"
+    year: 2022
+    url: "https://proceedings.neurips.cc/paper_files/paper/2022/hash/d9696563856bd350e4e7ac5e5812f23c-Abstract-Datasets_and_Benchmarks.html"

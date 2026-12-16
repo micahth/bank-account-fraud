@@ -1,0 +1,11 @@
+{
+  "age_proxies_dropped": [
+    "date_of_birth_distinct_emails_4w",
+    "employment_status",
+    "housing_status"
+  ],
+  "age_auc_from_other_features": 0.8815166423292852,
+  "age_auc_after_dropping_proxies": 0.7683842676744583,
+  "lightgbm_trees_without_age_proxies": 162,
+  "runtime_minutes": 4.2
+}
