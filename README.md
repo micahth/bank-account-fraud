@@ -157,6 +157,6 @@ Holmquist, M. (2026). *Bank account application fraud: Benchmarking and cost-sen
 
 The data comes from:
 
-Jesus, S., Pombal, J., Alves, D., Cruz, A., Saleiro, P., Ribeiro, R. P., Gama, J., & Bizarro, P. (2022). Turning the tables: Biased, imbalanced, dynamic tabular datasets for ML evaluation. *Advances in Neural Information Processing Systems, 35*. https://proceedings.neurips.cc/paper_files/paper/2022/hash/d9696563856bd350e4e7ac5e5812f23c-Abstract-Datasets_and_Benchmarks.html
+Jesus, S., Saleiro, P., & Pombal, J. (2022). Bank account fraud dataset suite (NeurIPS 2022) [Data set]. Kaggle. https://www.kaggle.com/datasets/sgpjesus/bank-account-fraud-dataset-neurips-2022
 
 Data license CC BY-NC-SA 4.0; code license MIT.
