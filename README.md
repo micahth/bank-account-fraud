@@ -155,10 +155,8 @@ If you use this analysis, please cite it as (APA 7th edition):
 
 Holmquist, M. T. (2026). *Bank account application fraud: Benchmarking and cost-sensitive thresholds* [Computer software]. GitHub. https://github.com/micahth/bank-account-fraud
 
-The data come from:
+The data comes from:
 
 Jesus, S., Pombal, J., Alves, D., Cruz, A., Saleiro, P., Ribeiro, R. P., Gama, J., & Bizarro, P. (2022). Turning the tables: Biased, imbalanced, dynamic tabular datasets for ML evaluation. *Advances in Neural Information Processing Systems, 35*. https://proceedings.neurips.cc/paper_files/paper/2022/hash/d9696563856bd350e4e7ac5e5812f23c-Abstract-Datasets_and_Benchmarks.html
 
 Data license CC BY-NC-SA 4.0; code license MIT.
-
-The same citation is in [`CITATION.cff`](CITATION.cff), so GitHub's **Cite this repository** button (in the About sidebar) gives it in APA and BibTeX.
